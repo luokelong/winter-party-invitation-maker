@@ -1,0 +1,8 @@
+{
+  "name": "Winter Party Invitation Maker",
+  "description": "Customize event details, layouts, penguin art & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
